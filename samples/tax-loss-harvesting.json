@@ -1,0 +1,99 @@
+{
+  "id": "tax_loss_harvesting",
+  "alias": "tlh",
+  "name": "Tax-Loss Harvesting Portfolio — $3,000 IRC §1211(b) Cap + Carryforward + 30-Day Wash-Sale Stress-Test",
+  "summary": "Realized capital losses exceeding gains by $13,400 generate the $3,000 current-year ordinary income offset and $10,400 carryforward, plus a 12-day re-buy demonstrating current US law ($0 spot crypto wash-sale disallowance) vs proposed/ETF stress-test.",
+  "config": {
+    "taxpayerName": "Morgan Rivera (Tax-Loss Harvesting)",
+    "taxYear": 2025,
+    "accountingScope": "per_wallet",
+    "costBasisMethod": "HIFO",
+    "filingStatus": "single_or_mfj",
+    "shortTermTaxRatePct": 32,
+    "longTermTaxRatePct": 15,
+    "washSaleStressTest": false,
+    "safeHarborMethod": "global_allocation"
+  },
+  "transactions": [
+    {
+      "id": "TX-401",
+      "date": "2025-01-18",
+      "wallet": "Coinbase",
+      "type": "BUY",
+      "asset": "ETH",
+      "quantity": 8,
+      "fiatValueCents": 2880000,
+      "feeCents": 10000,
+      "notes": "Peak-price ETH buy"
+    },
+    {
+      "id": "TX-402",
+      "date": "2025-02-05",
+      "wallet": "Kraken",
+      "type": "BUY",
+      "asset": "SOL",
+      "quantity": 100,
+      "fiatValueCents": 2400000,
+      "feeCents": 5000,
+      "notes": "Peak-price SOL buy"
+    },
+    {
+      "id": "TX-403",
+      "date": "2025-03-10",
+      "wallet": "Coinbase",
+      "type": "BUY",
+      "asset": "BTC",
+      "quantity": 0.25,
+      "fiatValueCents": 2000000,
+      "feeCents": 5000,
+      "notes": "BTC position with realized gain"
+    },
+    {
+      "id": "TX-404",
+      "date": "2025-06-20",
+      "wallet": "Coinbase",
+      "type": "SELL",
+      "asset": "BTC",
+      "quantity": 0.25,
+      "fiatValueCents": 2310000,
+      "feeCents": 5000,
+      "broker1099DA": "non_covered",
+      "notes": "BTC profit taking (+$3,000 ST gain)"
+    },
+    {
+      "id": "TX-405",
+      "date": "2025-11-12",
+      "wallet": "Coinbase",
+      "type": "SELL",
+      "asset": "ETH",
+      "quantity": 8,
+      "fiatValueCents": 2015000,
+      "feeCents": 5000,
+      "broker1099DA": "non_covered",
+      "notes": "Year-end ETH tax-loss harvest (-$8,800 ST loss)"
+    },
+    {
+      "id": "TX-406",
+      "date": "2025-11-24",
+      "wallet": "Coinbase",
+      "type": "BUY",
+      "asset": "ETH",
+      "quantity": 8,
+      "fiatValueCents": 2040000,
+      "feeCents": 5000,
+      "notes": "Re-bought ETH 12 days after harvest (legal under current spot law; triggers 30-day wash-sale stress-test)"
+    },
+    {
+      "id": "TX-407",
+      "date": "2025-12-08",
+      "wallet": "Kraken",
+      "type": "SELL",
+      "asset": "SOL",
+      "quantity": 100,
+      "fiatValueCents": 1650000,
+      "feeCents": 5000,
+      "broker1099DA": "non_covered",
+      "notes": "SOL tax-loss harvest (-$7,600 ST loss; net portfolio loss -$13,400)"
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "id": "eth_sol_staker_defi",
+  "alias": "staker",
+  "name": "ETH/SOL Staker & DeFi Swapper — Schedule 1 Ordinary Income + Short/Long Form 8949",
+  "summary": "Native ETH & SOL staking rewards plus a JUP airdrop create Schedule 1 ordinary income and fresh tax lots (zero double taxation), paired with Uniswap/Jupiter DEX swaps reported on Form 8949 Box I/L.",
+  "config": {
+    "taxpayerName": "Jordan Patel (Staking & DeFi)",
+    "taxYear": 2025,
+    "accountingScope": "per_wallet",
+    "costBasisMethod": "HIFO",
+    "filingStatus": "single_or_mfj",
+    "shortTermTaxRatePct": 24,
+    "longTermTaxRatePct": 15,
+    "washSaleStressTest": false,
+    "safeHarborMethod": "specific_unit_allocation"
+  },
+  "transactions": [
+    {
+      "id": "TX-201",
+      "date": "2023-09-01",
+      "wallet": "MetaMask DeFi",
+      "type": "BUY",
+      "asset": "ETH",
+      "quantity": 5,
+      "fiatValueCents": 825000,
+      "feeCents": 1500,
+      "notes": "Initial ETH position for staking & Uniswap"
+    },
+    {
+      "id": "TX-202",
+      "date": "2024-03-10",
+      "wallet": "Phantom Solana",
+      "type": "BUY",
+      "asset": "SOL",
+      "quantity": 120,
+      "fiatValueCents": 1680000,
+      "feeCents": 500,
+      "notes": "SOL staked on validator"
+    },
+    {
+      "id": "TX-203",
+      "date": "2025-02-15",
+      "wallet": "MetaMask DeFi",
+      "type": "STAKING",
+      "asset": "ETH",
+      "quantity": 0.45,
+      "fiatValueCents": 135000,
+      "feeCents": 0,
+      "notes": "Q1 ETH consensus staking rewards (FMV at receipt = basis)"
+    },
+    {
+      "id": "TX-204",
+      "date": "2025-03-20",
+      "wallet": "Phantom Solana",
+      "type": "STAKING",
+      "asset": "SOL",
+      "quantity": 12,
+      "fiatValueCents": 216000,
+      "feeCents": 0,
+      "notes": "SOL epoch staking rewards (Schedule 1 Line 8z)"
+    },
+    {
+      "id": "TX-205",
+      "date": "2025-04-05",
+      "wallet": "Phantom Solana",
+      "type": "AIRDROP",
+      "asset": "JUP",
+      "quantity": 1500,
+      "fiatValueCents": 120000,
+      "feeCents": 0,
+      "notes": "Jupiter JUP governance airdrop (Schedule 1 income + basis)"
+    },
+    {
+      "id": "TX-206",
+      "date": "2025-07-18",
+      "wallet": "MetaMask DeFi",
+      "type": "SWAP",
+      "asset": "ETH",
+      "quantity": 2,
+      "fiatValueCents": 720000,
+      "feeCents": 2500,
+      "receivedAsset": "USDC",
+      "receivedQuantity": 7175,
+      "broker1099DA": "none",
+      "notes": "Uniswap v3 ETH -> USDC swap (Form 8949 Box I/L)"
+    },
+    {
+      "id": "TX-207",
+      "date": "2025-09-10",
+      "wallet": "Phantom Solana",
+      "type": "SWAP",
+      "asset": "JUP",
+      "quantity": 1500,
+      "fiatValueCents": 165000,
+      "feeCents": 200,
+      "receivedAsset": "SOL",
+      "receivedQuantity": 8.25,
+      "broker1099DA": "none",
+      "notes": "Jupiter DEX JUP -> SOL swap (zero double-taxation on airdrop)"
+    },
+    {
+      "id": "TX-208",
+      "date": "2025-11-04",
+      "wallet": "Phantom Solana",
+      "type": "SELL",
+      "asset": "SOL",
+      "quantity": 40,
+      "fiatValueCents": 880000,
+      "feeCents": 1000,
+      "broker1099DA": "none",
+      "notes": "Self-custody SOL off-ramp sale (Form 8949 Box I/L)"
+    }
+  ]
+}

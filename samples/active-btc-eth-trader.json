@@ -1,0 +1,100 @@
+{
+  "id": "active_btc_eth_trader",
+  "alias": "trader",
+  "name": "Active BTC/ETH Trader — Per-Wallet HIFO vs FIFO ($11,400 Gain Reduction) + 1099-DA Basis Gap",
+  "summary": "Multi-wallet BTC & ETH trader across Coinbase, Kraken & Ledger Cold. Per-Wallet HIFO cuts taxable gains by $11,400 vs Per-Wallet FIFO while isolating untouched Ledger Cold lots from Universal Pooling and defending against 2025 Form 1099-DA zero-basis traps.",
+  "config": {
+    "taxpayerName": "Alex Morgan (Individual Form 1040)",
+    "taxYear": 2025,
+    "accountingScope": "per_wallet",
+    "costBasisMethod": "HIFO",
+    "filingStatus": "single_or_mfj",
+    "shortTermTaxRatePct": 32,
+    "longTermTaxRatePct": 15,
+    "washSaleStressTest": false,
+    "safeHarborMethod": "global_allocation"
+  },
+  "transactions": [
+    {
+      "id": "TX-101",
+      "date": "2023-06-15",
+      "wallet": "Coinbase",
+      "type": "BUY",
+      "asset": "BTC",
+      "quantity": 0.4,
+      "fiatValueCents": 1200000,
+      "feeCents": 0,
+      "notes": "2023 Coinbase BTC accumulation lot"
+    },
+    {
+      "id": "TX-102",
+      "date": "2024-02-10",
+      "wallet": "Kraken",
+      "type": "BUY",
+      "asset": "ETH",
+      "quantity": 2,
+      "fiatValueCents": 500000,
+      "feeCents": 0,
+      "notes": "2024 Kraken ETH lot"
+    },
+    {
+      "id": "TX-103",
+      "date": "2024-11-28",
+      "wallet": "Ledger Cold",
+      "type": "BUY",
+      "asset": "BTC",
+      "quantity": 0.5,
+      "fiatValueCents": 4800000,
+      "feeCents": 0,
+      "notes": "High-basis cold-storage lot (isolated under 2025 Per-Wallet rule)"
+    },
+    {
+      "id": "TX-104",
+      "date": "2024-12-02",
+      "wallet": "Coinbase",
+      "type": "BUY",
+      "asset": "BTC",
+      "quantity": 0.4,
+      "fiatValueCents": 2080000,
+      "feeCents": 0,
+      "notes": "Late-2024 Coinbase BTC lot"
+    },
+    {
+      "id": "TX-105",
+      "date": "2024-12-14",
+      "wallet": "Kraken",
+      "type": "BUY",
+      "asset": "ETH",
+      "quantity": 2,
+      "fiatValueCents": 760000,
+      "feeCents": 0,
+      "notes": "Late-2024 Kraken ETH lot"
+    },
+    {
+      "id": "TX-106",
+      "date": "2025-05-14",
+      "wallet": "Coinbase",
+      "type": "SELL",
+      "asset": "BTC",
+      "quantity": 0.4,
+      "fiatValueCents": 4120000,
+      "feeCents": 20000,
+      "broker1099DA": "non_covered",
+      "brokerReportedProceedsCents": 4120000,
+      "notes": "2025 Coinbase Form 1099-DA sale (Box 1g blank -> Box H/K)"
+    },
+    {
+      "id": "TX-107",
+      "date": "2025-08-22",
+      "wallet": "Kraken",
+      "type": "SELL",
+      "asset": "ETH",
+      "quantity": 2,
+      "fiatValueCents": 840000,
+      "feeCents": 10000,
+      "broker1099DA": "non_covered",
+      "brokerReportedProceedsCents": 830000,
+      "notes": "2025 Kraken Form 1099-DA ETH sale (Box H/K)"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+You can use this transaction report to inform your likely tax obligations
+Transactions
+User,Alex Morgan,CB-884120
+Timestamp,Transaction Type,Asset,Quantity Transacted,Spot Price at Transaction,Subtotal,Total (inclusive of fees and/or spread),Fees and/or Spread,Notes
+2023-06-15T14:10:00Z,Buy,BTC,0.4,30000,12000,12000,0,2023 Coinbase BTC accumulation lot
+2024-12-02T16:45:00Z,Buy,BTC,0.4,52000,20800,20800,0,Late-2024 Coinbase BTC lot
+2025-03-10T09:15:00Z,Staking Income,ETH,0.35,2800,980,980,0,Coinbase ETH staking reward (Schedule 1 Line 8z)
+2025-05-14T18:30:00Z,Sell,BTC,0.4,103000,41200,41000,200,2025 Coinbase Form 1099-DA sale (Box 1g blank)
+2025-09-12T11:00:00Z,Sell,ETH,0.35,3400,1190,1180,10,Sold staked ETH (basis = $980 FMV at receipt)

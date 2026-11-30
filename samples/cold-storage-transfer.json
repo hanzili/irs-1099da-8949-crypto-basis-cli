@@ -1,0 +1,115 @@
+{
+  "id": "cold_storage_transfer",
+  "alias": "coldstorage",
+  "name": "Long-Term Cold-Storage Transfer — Coinbase → Ledger → Kraken Preserving 2021 LTCG",
+  "summary": "2021 BTC & ETH bought on Coinbase, self-transferred to Ledger Cold Storage, then moved to Kraken in 2025 and sold. Proves tax-free transfer basis & 2021 holding period preservation (>365d Part II Box K) versus a catastrophic zero-basis error.",
+  "config": {
+    "taxpayerName": "Taylor Chen (Cold-Storage HODLer)",
+    "taxYear": 2025,
+    "accountingScope": "per_wallet",
+    "costBasisMethod": "FIFO",
+    "filingStatus": "single_or_mfj",
+    "shortTermTaxRatePct": 35,
+    "longTermTaxRatePct": 15,
+    "washSaleStressTest": false,
+    "safeHarborMethod": "specific_unit_allocation"
+  },
+  "transactions": [
+    {
+      "id": "TX-301",
+      "date": "2021-05-20",
+      "wallet": "Coinbase",
+      "type": "BUY",
+      "asset": "BTC",
+      "quantity": 1,
+      "fiatValueCents": 3800000,
+      "feeCents": 15000,
+      "notes": "Original 2021 BTC purchase on Coinbase"
+    },
+    {
+      "id": "TX-302",
+      "date": "2021-07-12",
+      "wallet": "Coinbase",
+      "type": "BUY",
+      "asset": "ETH",
+      "quantity": 10,
+      "fiatValueCents": 2100000,
+      "feeCents": 10000,
+      "notes": "Original 2021 ETH purchase on Coinbase"
+    },
+    {
+      "id": "TX-303",
+      "date": "2022-01-15",
+      "wallet": "Coinbase",
+      "toWallet": "Ledger Cold",
+      "type": "TRANSFER",
+      "asset": "BTC",
+      "quantity": 1,
+      "fiatValueCents": 0,
+      "feeCents": 1200,
+      "notes": "Tax-free self-transfer Coinbase -> Ledger Cold (preserves 2021-05-20 date)"
+    },
+    {
+      "id": "TX-304",
+      "date": "2022-01-16",
+      "wallet": "Coinbase",
+      "toWallet": "Ledger Cold",
+      "type": "TRANSFER",
+      "asset": "ETH",
+      "quantity": 10,
+      "fiatValueCents": 0,
+      "feeCents": 1800,
+      "notes": "Tax-free self-transfer Coinbase -> Ledger Cold (preserves 2021-07-12 date)"
+    },
+    {
+      "id": "TX-305",
+      "date": "2025-04-02",
+      "wallet": "Ledger Cold",
+      "toWallet": "Kraken",
+      "type": "TRANSFER",
+      "asset": "BTC",
+      "quantity": 0.6,
+      "fiatValueCents": 0,
+      "feeCents": 1500,
+      "notes": "Tax-free self-transfer Ledger Cold -> Kraken for partial liquidation"
+    },
+    {
+      "id": "TX-306",
+      "date": "2025-04-05",
+      "wallet": "Kraken",
+      "type": "SELL",
+      "asset": "BTC",
+      "quantity": 0.6,
+      "fiatValueCents": 5400000,
+      "feeCents": 15000,
+      "broker1099DA": "non_covered",
+      "brokerReportedProceedsCents": 5400000,
+      "notes": "Kraken 1099-DA has NO cost basis (transferred in) -> Box K Long-Term!"
+    },
+    {
+      "id": "TX-307",
+      "date": "2025-09-18",
+      "wallet": "Ledger Cold",
+      "toWallet": "Kraken",
+      "type": "TRANSFER",
+      "asset": "ETH",
+      "quantity": 4,
+      "fiatValueCents": 0,
+      "feeCents": 900,
+      "notes": "Tax-free self-transfer Ledger Cold -> Kraken"
+    },
+    {
+      "id": "TX-308",
+      "date": "2025-09-20",
+      "wallet": "Kraken",
+      "type": "SELL",
+      "asset": "ETH",
+      "quantity": 4,
+      "fiatValueCents": 1520000,
+      "feeCents": 6000,
+      "broker1099DA": "non_covered",
+      "brokerReportedProceedsCents": 1514000,
+      "notes": "Long-Term ETH sale preserving 2021-07-12 acquisition date -> Box K!"
+    }
+  ]
+}

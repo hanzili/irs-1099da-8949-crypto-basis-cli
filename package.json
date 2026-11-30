@@ -1,0 +1,43 @@
+{
+  "name": "irs-1099da-8949-crypto-basis-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency, 100% offline Node.js CLI & ESM library for 2025/2026 IRS Form 1099-DA & Form 8949 Crypto Cost Basis: Treas. Reg. 1.1012-1(h) & Rev. Proc. 2024-28 Per-Wallet lot isolation vs Universal Pooling, 6-way FIFO/HIFO/LIFO tax savings matrix, tax-free self-transfers, staking Schedule 1 income, Form 8949 Boxes G-L & 2025 phantom zero-basis trap audit, IRC 1211(b) USD 3,000 loss carryforward, 30-day wash-sale stress-test, and multi-exchange CSV import.",
+  "type": "module",
+  "main": "src/engine.mjs",
+  "exports": {
+    ".": "./src/engine.mjs",
+    "./formatters": "./src/formatters.mjs"
+  },
+  "bin": {
+    "crypto-basis": "./bin/cli.mjs",
+    "cryptobasis": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "crypto-tax",
+    "form-8949",
+    "form-1099-da",
+    "cost-basis",
+    "fifo",
+    "hifo",
+    "irs",
+    "bitcoin",
+    "tax",
+    "cli",
+    "local-first",
+    "nodejs",
+    "zero-dependency"
+  ],
+  "author": "hanzili",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "homepage": "https://cryptobasis.hanzilla.co",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hanzili/irs-1099da-8949-crypto-basis-cli.git"
+  }
+}
